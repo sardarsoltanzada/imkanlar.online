@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.system_generated/
+test_api.py
+test_import.py
+data/users.json

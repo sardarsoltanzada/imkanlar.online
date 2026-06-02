@@ -1,0 +1,7 @@
+/* extra.css – Dynamic enhancements and interactive triggers */
+
+/* Card glow tracker interaction */
+.card {
+  --x: 50%;
+  --y: 50%;
+}
